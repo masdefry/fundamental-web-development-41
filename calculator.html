@@ -1,0 +1,14 @@
+<script>
+  const num1 = prompt('Masukan digit angka pertama');
+  const num2 = prompt('Masukan digit angka kedua');
+  const operator = prompt('Masukan operator matematika (+, -, /, *)');
+
+  let result = 0;
+  if (operator === '+') {
+    result = num1 + num2;
+  } else if (operator === '-') {
+    result = num1 - num2;
+  }
+
+  alert(`${num1} ${operator} ${num2} = ${result}`);
+</script>
